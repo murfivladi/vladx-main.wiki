@@ -16,14 +16,14 @@
 - Настроит все необходимые зависимости
 
 ```bash
-curl -fsSL https://vladislavb.ru/install.sh | bash
+curl -fsSL https://vladislavb.ru/vladx/install.sh | bash
 ```
 
 ### Установка из локального файла
 
 ```bash
 # Скачайте скрипт
-curl -O https://vladislavb.ru/install.sh
+curl -O https://vladislavb.ru/vladx/install.sh
 
 # Запустите установку
 chmod +x install.sh
@@ -47,7 +47,7 @@ VLADX_DOWNLOAD_URL=https://example.com/vladx.zip ./install.sh
 
 ```bash
 # Скачайте архив
-wget https://vladislavb.ru/vladx-latest.zip
+wget https://vladislavb.ru/vladx/vladx-latest.zip
 
 # Распакуйте
 unzip vladx-latest.zip
@@ -56,90 +56,6 @@ unzip vladx-latest.zip
 cd vladx
 ./install.sh
 ```
-
-## Установка через npm
-
-### Глобальная установка
-
-Установите VladX глобально для использования из любой директории:
-
-```bash
-npm install -g vladx
-```
-
-Проверьте установку:
-
-```bash
-vlad --version
-```
-
-### Локальная установка
-
-Установите VladX в проект:
-
-```bash
-npm install vladx
-```
-
-Используйте через npx:
-
-```bash
-npx vlad script.vx
-```
-
-## Установка через другие менеджеры пакетов
-
-### Yarn
-
-Глобальная установка:
-```bash
-yarn global add vladx
-```
-
-Локальная установка:
-```bash
-yarn add vladx
-```
-
-### pnpm
-
-Глобальная установка:
-```bash
-pnpm add -g vladx
-```
-
-Локальная установка:
-```bash
-pnpm add vladx
-```
-
-## Установка из исходного кода
-
-### Клонирование репозитория
-
-```bash
-git clone https://github.com/your-repo/vladx.git
-cd vladx
-```
-
-### Установка зависимостей
-
-```bash
-npm install
-```
-
-### Сборка
-
-```bash
-npm run build
-```
-
-### Установка локально
-
-```bash
-npm link
-```
-
 ## Проверка установки
 
 Создайте файл `test.vx`:
