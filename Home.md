@@ -94,22 +94,22 @@ vlad hello.vx
 
 ## Документация
 
-- [Установка](Installation.md)
-- [Синтаксис](Syntax.md)
-- [Переменные и типы](Variables.md)
-- [Операторы](Operators.md)
-- [Управляющие конструкции](Control-Flow.md)
-- [Функции](Functions.md)
-- [Классы и ООП](Classes.md)
-- [Модули](Modules.md)
-- [Встроенные функции](Built-ins.md)
-- [Примеры](Examples.md)
+- [Установка](Installation)
+- [Синтаксис](Syntax)
+- [Переменные и типы](Variables)
+- [Операторы](Operators)
+- [Управляющие конструкции](Control-Flow)
+- [Функции](Functions)
+- [Классы и ООП](Classes)
+- [Модули](Modules)
+- [Встроенные функции](Built-ins)
+- [Примеры](Examples)
 
 ## Поддержка
 
-- 📚 [Документация](https://github.com/your-repo/vladx/wiki)
-- 🐛 [Баг-трекер](https://github.com/your-repo/vladx/issues)
-- 💬 [Сообщество](https://github.com/your-repo/vladx/discussions)
+- 📚 [Документация](https://github.com/murfivladi/vladx-main/wiki)
+- 🐛 [Баг-трекер](https://github.com/murfivladi/vladx-main/issues)
+- 💬 [Сообщество](https://github.com/murfivladi/vladx-main/discussions)
 
 ## Лицензия
 
